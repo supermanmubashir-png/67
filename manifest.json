@@ -1,0 +1,14 @@
+{
+  "name": "The 67 Reveal — Shayaan",
+  "short_name": "67 Reveal",
+  "description": "A spectacular animated reveal of Shayaan's favourite number.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090d1d",
+  "theme_color": "#090d1d",
+  "icons": [
+    {"src":"icon.png","sizes":"128x128","type":"image/png","purpose":"any maskable"}
+  ]
+}
