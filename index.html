@@ -52,7 +52,7 @@ button{font:inherit;cursor:pointer;color:white;border:0}
 .small{font-size:.78rem;color:#aebedb;line-height:1.6}
 @media(max-width:480px){#hud{top:9px;left:8px;right:8px}.hudbox{padding:9px 10px;font-size:.68rem}#timerWrap{top:54px;left:8px;right:8px}#field{padding-top:84px;gap:5px}.tile{flex-basis:clamp(48px,15vw,68px);height:clamp(42px,12vw,60px);border-radius:12px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
-</style>
+<style id="mirstudio-credit-style">.mirstudio-credit{position:fixed;z-index:4;left:50%;bottom:max(6px,env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;gap:7px;max-width:calc(100vw - 16px);padding:6px 11px;border:1px solid rgba(255,255,255,.16);border-radius:999px;background:rgba(12,16,27,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:rgba(255,255,255,.72);font:500 10px/1.25 system-ui,-apple-system,Segoe UI,sans-serif;letter-spacing:.015em;white-space:nowrap;box-shadow:0 4px 18px rgba(0,0,0,.12);pointer-events:none}.mirstudio-credit strong{color:rgba(255,255,255,.94);font-weight:700}.mirstudio-credit a{color:#b9d8ff;text-decoration:none;font-weight:700;pointer-events:auto}.mirstudio-credit a:hover{text-decoration:underline}@media(max-width:360px){.mirstudio-credit{font-size:9px;padding:5px 8px;gap:5px}}@media(prefers-reduced-motion:reduce){.mirstudio-credit{backdrop-filter:none;-webkit-backdrop-filter:none}}</style></style>
 </head>
 <body><div id="stars"></div>
 <main id="intro"><section class="glass">
@@ -98,4 +98,5 @@ function restart(){overlay.style.display='none';$('wrong').textContent='WRONG!';
 play.addEventListener('click',startGame);
 if('serviceWorker'in navigator&&location.protocol!=='file:')window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
 })();
-</script></body></html>
+</script><footer class="mirstudio-credit" aria-label="MirStudio project credit"><strong>MirStudio</strong><span>· A project by MirStudio</span><span>· © 2026</span><a href="https://supermanmubashir-png.github.io/MirStudio/" target="_blank" rel="noopener noreferrer">Visit MirStudio ↗</a></footer>
+</body></html>
